@@ -1,0 +1,12 @@
+# Starts PostgreSQL only (bonus). Run the API and client locally as described in the README.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: sweety
+      POSTGRES_PASSWORD: sweety
+      POSTGRES_DB: sweety
+    ports: ["5544:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+volumes:
+  pgdata:
